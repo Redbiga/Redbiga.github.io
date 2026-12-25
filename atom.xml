@@ -3,11 +3,11 @@
   <title>山麋一笑</title>
   
   
-  <link href="http://www.bojiboqi.fun/atom.xml" rel="self"/>
+  <link href="https://redbiga.github.io/atom.xml" rel="self"/>
   
-  <link href="http://www.bojiboqi.fun/"/>
+  <link href="https://redbiga.github.io/"/>
   <updated>2024-09-25T00:10:39.911Z</updated>
-  <id>http://www.bojiboqi.fun/</id>
+  <id>https://redbiga.github.io/</id>
   
   <author>
     <name>山麋一笑</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>IDEA断点</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/IDEA%E6%96%AD%E7%82%B9/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/IDEA%E6%96%AD%E7%82%B9/</id>
+    <link href="https://redbiga.github.io/2024/09/24/IDEA%E6%96%AD%E7%82%B9/"/>
+    <id>https://redbiga.github.io/2024/09/24/IDEA%E6%96%AD%E7%82%B9/</id>
     <published>2024-09-24T15:33:01.197Z</published>
     <updated>2024-09-25T00:10:39.911Z</updated>
     
@@ -34,17 +34,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="断点" scheme="http://www.bojiboqi.fun/tags/%E6%96%AD%E7%82%B9/"/>
+    <category term="断点" scheme="https://redbiga.github.io/tags/%E6%96%AD%E7%82%B9/"/>
     
   </entry>
   
   <entry>
     <title>SQL-递归查询（with recursive）</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/26-%E8%BF%9B%E9%98%B6SQL-%E9%80%92%E5%BD%92%E6%9F%A5%E8%AF%A2%EF%BC%88with%20recursive%EF%BC%89/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/26-%E8%BF%9B%E9%98%B6SQL-%E9%80%92%E5%BD%92%E6%9F%A5%E8%AF%A2%EF%BC%88with%20recursive%EF%BC%89/</id>
+    <link href="https://redbiga.github.io/2024/09/24/26-%E8%BF%9B%E9%98%B6SQL-%E9%80%92%E5%BD%92%E6%9F%A5%E8%AF%A2%EF%BC%88with%20recursive%EF%BC%89/"/>
+    <id>https://redbiga.github.io/2024/09/24/26-%E8%BF%9B%E9%98%B6SQL-%E9%80%92%E5%BD%92%E6%9F%A5%E8%AF%A2%EF%BC%88with%20recursive%EF%BC%89/</id>
     <published>2024-09-24T15:31:35.465Z</published>
     <updated>2024-09-24T16:02:24.896Z</updated>
     
@@ -59,17 +59,17 @@
     
     
     
-    <category term="数据库" scheme="http://www.bojiboqi.fun/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/"/>
+    <category term="数据库" scheme="https://redbiga.github.io/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/"/>
     
     
-    <category term="mysql" scheme="http://www.bojiboqi.fun/tags/mysql/"/>
+    <category term="mysql" scheme="https://redbiga.github.io/tags/mysql/"/>
     
   </entry>
   
   <entry>
     <title>表去重</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E8%A1%A8%E5%8E%BB%E9%87%8D/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E8%A1%A8%E5%8E%BB%E9%87%8D/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E8%A1%A8%E5%8E%BB%E9%87%8D/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E8%A1%A8%E5%8E%BB%E9%87%8D/</id>
     <published>2024-09-24T15:30:25.240Z</published>
     <updated>2024-09-24T15:40:33.805Z</updated>
     
@@ -84,17 +84,17 @@
     
     
     
-    <category term="数据库" scheme="http://www.bojiboqi.fun/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/"/>
+    <category term="数据库" scheme="https://redbiga.github.io/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/"/>
     
     
-    <category term="mysql" scheme="http://www.bojiboqi.fun/tags/mysql/"/>
+    <category term="mysql" scheme="https://redbiga.github.io/tags/mysql/"/>
     
   </entry>
   
   <entry>
     <title>缓存</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E7%BC%93%E5%AD%98/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E7%BC%93%E5%AD%98/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E7%BC%93%E5%AD%98/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E7%BC%93%E5%AD%98/</id>
     <published>2024-09-24T15:29:24.614Z</published>
     <updated>2024-09-24T15:39:58.012Z</updated>
     
@@ -110,17 +110,17 @@
     
     
     
-    <category term="缓存" scheme="http://www.bojiboqi.fun/categories/%E7%BC%93%E5%AD%98/"/>
+    <category term="缓存" scheme="https://redbiga.github.io/categories/%E7%BC%93%E5%AD%98/"/>
     
     
-    <category term="缓存" scheme="http://www.bojiboqi.fun/tags/%E7%BC%93%E5%AD%98/"/>
+    <category term="缓存" scheme="https://redbiga.github.io/tags/%E7%BC%93%E5%AD%98/"/>
     
   </entry>
   
   <entry>
     <title>使用MP进行curd错误记录</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E4%BD%BF%E7%94%A8MP%E8%BF%9B%E8%A1%8Ccurd%E9%94%99%E8%AF%AF%E8%AE%B0%E5%BD%95/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E4%BD%BF%E7%94%A8MP%E8%BF%9B%E8%A1%8Ccurd%E9%94%99%E8%AF%AF%E8%AE%B0%E5%BD%95/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E4%BD%BF%E7%94%A8MP%E8%BF%9B%E8%A1%8Ccurd%E9%94%99%E8%AF%AF%E8%AE%B0%E5%BD%95/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E4%BD%BF%E7%94%A8MP%E8%BF%9B%E8%A1%8Ccurd%E9%94%99%E8%AF%AF%E8%AE%B0%E5%BD%95/</id>
     <published>2024-09-24T15:24:55.134Z</published>
     <updated>2024-09-24T16:17:08.918Z</updated>
     
@@ -135,19 +135,19 @@
     
     
     
-    <category term="中间件" scheme="http://www.bojiboqi.fun/categories/%E4%B8%AD%E9%97%B4%E4%BB%B6/"/>
+    <category term="中间件" scheme="https://redbiga.github.io/categories/%E4%B8%AD%E9%97%B4%E4%BB%B6/"/>
     
     
-    <category term="mybatis" scheme="http://www.bojiboqi.fun/tags/mybatis/"/>
+    <category term="mybatis" scheme="https://redbiga.github.io/tags/mybatis/"/>
     
-    <category term="bug" scheme="http://www.bojiboqi.fun/tags/bug/"/>
+    <category term="bug" scheme="https://redbiga.github.io/tags/bug/"/>
     
   </entry>
   
   <entry>
     <title>打包的jar上传到服务器找不到主清单解决方法</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E6%89%93%E5%8C%85%E7%9A%84jar%E4%B8%8A%E4%BC%A0%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%BE%E4%B8%8D%E5%88%B0%E4%B8%BB%E6%B8%85%E5%8D%95%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E6%89%93%E5%8C%85%E7%9A%84jar%E4%B8%8A%E4%BC%A0%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%BE%E4%B8%8D%E5%88%B0%E4%B8%BB%E6%B8%85%E5%8D%95%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E6%89%93%E5%8C%85%E7%9A%84jar%E4%B8%8A%E4%BC%A0%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%BE%E4%B8%8D%E5%88%B0%E4%B8%BB%E6%B8%85%E5%8D%95%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E6%89%93%E5%8C%85%E7%9A%84jar%E4%B8%8A%E4%BC%A0%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%BE%E4%B8%8D%E5%88%B0%E4%B8%BB%E6%B8%85%E5%8D%95%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/</id>
     <published>2024-09-24T15:23:08.521Z</published>
     <updated>2024-09-24T15:38:56.536Z</updated>
     
@@ -163,19 +163,19 @@
     
     
     
-    <category term="项目" scheme="http://www.bojiboqi.fun/categories/%E9%A1%B9%E7%9B%AE/"/>
+    <category term="项目" scheme="https://redbiga.github.io/categories/%E9%A1%B9%E7%9B%AE/"/>
     
     
-    <category term="bug" scheme="http://www.bojiboqi.fun/tags/bug/"/>
+    <category term="bug" scheme="https://redbiga.github.io/tags/bug/"/>
     
-    <category term="项目" scheme="http://www.bojiboqi.fun/tags/%E9%A1%B9%E7%9B%AE/"/>
+    <category term="项目" scheme="https://redbiga.github.io/tags/%E9%A1%B9%E7%9B%AE/"/>
     
   </entry>
   
   <entry>
     <title>虚拟机连接Docker中的mysql报10060错</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E8%99%9A%E6%8B%9F%E6%9C%BA%E8%BF%9E%E6%8E%A5Docker%E4%B8%AD%E7%9A%84mysql%E6%8A%A510060%E9%94%99/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E8%99%9A%E6%8B%9F%E6%9C%BA%E8%BF%9E%E6%8E%A5Docker%E4%B8%AD%E7%9A%84mysql%E6%8A%A510060%E9%94%99/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E8%99%9A%E6%8B%9F%E6%9C%BA%E8%BF%9E%E6%8E%A5Docker%E4%B8%AD%E7%9A%84mysql%E6%8A%A510060%E9%94%99/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E8%99%9A%E6%8B%9F%E6%9C%BA%E8%BF%9E%E6%8E%A5Docker%E4%B8%AD%E7%9A%84mysql%E6%8A%A510060%E9%94%99/</id>
     <published>2024-09-24T15:22:28.837Z</published>
     <updated>2024-09-24T15:40:19.537Z</updated>
     
@@ -189,21 +189,21 @@
     
     
     
-    <category term="bug" scheme="http://www.bojiboqi.fun/categories/bug/"/>
+    <category term="bug" scheme="https://redbiga.github.io/categories/bug/"/>
     
     
-    <category term="mysql" scheme="http://www.bojiboqi.fun/tags/mysql/"/>
+    <category term="mysql" scheme="https://redbiga.github.io/tags/mysql/"/>
     
-    <category term="docker" scheme="http://www.bojiboqi.fun/tags/docker/"/>
+    <category term="docker" scheme="https://redbiga.github.io/tags/docker/"/>
     
-    <category term="byg" scheme="http://www.bojiboqi.fun/tags/byg/"/>
+    <category term="byg" scheme="https://redbiga.github.io/tags/byg/"/>
     
   </entry>
   
   <entry>
     <title>线程异常和spring异常扩散机制</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E7%BA%BF%E7%A8%8B%E5%BC%82%E5%B8%B8%E5%92%8Cspring%E5%BC%82%E5%B8%B8%E6%89%A9%E6%95%A3%E6%9C%BA%E5%88%B6/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E7%BA%BF%E7%A8%8B%E5%BC%82%E5%B8%B8%E5%92%8Cspring%E5%BC%82%E5%B8%B8%E6%89%A9%E6%95%A3%E6%9C%BA%E5%88%B6/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E7%BA%BF%E7%A8%8B%E5%BC%82%E5%B8%B8%E5%92%8Cspring%E5%BC%82%E5%B8%B8%E6%89%A9%E6%95%A3%E6%9C%BA%E5%88%B6/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E7%BA%BF%E7%A8%8B%E5%BC%82%E5%B8%B8%E5%92%8Cspring%E5%BC%82%E5%B8%B8%E6%89%A9%E6%95%A3%E6%9C%BA%E5%88%B6/</id>
     <published>2024-09-24T15:21:50.470Z</published>
     <updated>2024-09-24T15:39:49.520Z</updated>
     
@@ -218,17 +218,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="异常" scheme="http://www.bojiboqi.fun/tags/%E5%BC%82%E5%B8%B8/"/>
+    <category term="异常" scheme="https://redbiga.github.io/tags/%E5%BC%82%E5%B8%B8/"/>
     
   </entry>
   
   <entry>
     <title>Java常见集合源码分析</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Java%E5%B8%B8%E8%A7%81%E9%9B%86%E5%90%88%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Java%E5%B8%B8%E8%A7%81%E9%9B%86%E5%90%88%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Java%E5%B8%B8%E8%A7%81%E9%9B%86%E5%90%88%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90/"/>
+    <id>https://redbiga.github.io/2024/09/24/Java%E5%B8%B8%E8%A7%81%E9%9B%86%E5%90%88%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90/</id>
     <published>2024-09-24T15:20:31.380Z</published>
     <updated>2024-09-25T00:08:36.728Z</updated>
     
@@ -247,17 +247,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="集合" scheme="http://www.bojiboqi.fun/tags/%E9%9B%86%E5%90%88/"/>
+    <category term="集合" scheme="https://redbiga.github.io/tags/%E9%9B%86%E5%90%88/"/>
     
   </entry>
   
   <entry>
     <title>Java 8 Optional</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Java%208%20Optional/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Java%208%20Optional/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Java%208%20Optional/"/>
+    <id>https://redbiga.github.io/2024/09/24/Java%208%20Optional/</id>
     <published>2024-09-24T15:18:54.969Z</published>
     <updated>2024-09-24T15:49:19.825Z</updated>
     
@@ -271,17 +271,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>流Stream基础</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E6%B5%81Stream%E5%9F%BA%E7%A1%80/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E6%B5%81Stream%E5%9F%BA%E7%A1%80/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E6%B5%81Stream%E5%9F%BA%E7%A1%80/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E6%B5%81Stream%E5%9F%BA%E7%A1%80/</id>
     <published>2024-09-24T15:16:17.419Z</published>
     <updated>2024-09-24T16:11:38.207Z</updated>
     
@@ -298,17 +298,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>lambda表达式</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F/</id>
+    <link href="https://redbiga.github.io/2024/09/24/lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F/"/>
+    <id>https://redbiga.github.io/2024/09/24/lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F/</id>
     <published>2024-09-24T15:15:43.048Z</published>
     <updated>2024-09-24T15:54:03.446Z</updated>
     
@@ -324,17 +324,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>Stream中的Pipeline理解</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Stream%E4%B8%AD%E7%9A%84Pipeline%E7%90%86%E8%A7%A3/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Stream%E4%B8%AD%E7%9A%84Pipeline%E7%90%86%E8%A7%A3/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Stream%E4%B8%AD%E7%9A%84Pipeline%E7%90%86%E8%A7%A3/"/>
+    <id>https://redbiga.github.io/2024/09/24/Stream%E4%B8%AD%E7%9A%84Pipeline%E7%90%86%E8%A7%A3/</id>
     <published>2024-09-24T15:14:35.328Z</published>
     <updated>2024-09-24T16:14:45.275Z</updated>
     
@@ -349,17 +349,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>Java Consumer示例</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Java%20Consumer%E7%A4%BA%E4%BE%8B/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Java%20Consumer%E7%A4%BA%E4%BE%8B/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Java%20Consumer%E7%A4%BA%E4%BE%8B/"/>
+    <id>https://redbiga.github.io/2024/09/24/Java%20Consumer%E7%A4%BA%E4%BE%8B/</id>
     <published>2024-09-24T15:13:29.942Z</published>
     <updated>2024-09-24T15:48:16.939Z</updated>
     
@@ -375,17 +375,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>Java Supplier示例</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Java%20Supplier%E7%A4%BA%E4%BE%8B/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Java%20Supplier%E7%A4%BA%E4%BE%8B/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Java%20Supplier%E7%A4%BA%E4%BE%8B/"/>
+    <id>https://redbiga.github.io/2024/09/24/Java%20Supplier%E7%A4%BA%E4%BE%8B/</id>
     <published>2024-09-24T15:13:01.743Z</published>
     <updated>2024-09-24T15:48:27.924Z</updated>
     
@@ -401,17 +401,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>流Stream的Map-Reduce操作</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E6%B5%81Stream%E7%9A%84Map-Reduce%E6%93%8D%E4%BD%9C/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E6%B5%81Stream%E7%9A%84Map-Reduce%E6%93%8D%E4%BD%9C/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E6%B5%81Stream%E7%9A%84Map-Reduce%E6%93%8D%E4%BD%9C/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E6%B5%81Stream%E7%9A%84Map-Reduce%E6%93%8D%E4%BD%9C/</id>
     <published>2024-09-24T15:12:36.534Z</published>
     <updated>2024-09-24T16:11:46.577Z</updated>
     
@@ -427,17 +427,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>流Stream并行编程</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E6%B5%81Stream%E5%B9%B6%E8%A1%8C%E7%BC%96%E7%A8%8B/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E6%B5%81Stream%E5%B9%B6%E8%A1%8C%E7%BC%96%E7%A8%8B/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E6%B5%81Stream%E5%B9%B6%E8%A1%8C%E7%BC%96%E7%A8%8B/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E6%B5%81Stream%E5%B9%B6%E8%A1%8C%E7%BC%96%E7%A8%8B/</id>
     <published>2024-09-24T15:11:55.405Z</published>
     <updated>2024-09-24T16:11:42.293Z</updated>
     
@@ -454,17 +454,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>Stream流 collect()方法</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Stream%E6%B5%81%20collect()%E6%96%B9%E6%B3%95/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Stream%E6%B5%81%20collect()%E6%96%B9%E6%B3%95/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Stream%E6%B5%81%20collect()%E6%96%B9%E6%B3%95/"/>
+    <id>https://redbiga.github.io/2024/09/24/Stream%E6%B5%81%20collect()%E6%96%B9%E6%B3%95/</id>
     <published>2024-09-24T15:11:16.285Z</published>
     <updated>2024-09-24T16:09:11.364Z</updated>
     
@@ -478,17 +478,17 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
   </entry>
   
   <entry>
     <title>Java集合框架中的高阶函数</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/Java%E9%9B%86%E5%90%88%E6%A1%86%E6%9E%B6%E4%B8%AD%E7%9A%84%E9%AB%98%E9%98%B6%E5%87%BD%E6%95%B0/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/Java%E9%9B%86%E5%90%88%E6%A1%86%E6%9E%B6%E4%B8%AD%E7%9A%84%E9%AB%98%E9%98%B6%E5%87%BD%E6%95%B0/</id>
+    <link href="https://redbiga.github.io/2024/09/24/Java%E9%9B%86%E5%90%88%E6%A1%86%E6%9E%B6%E4%B8%AD%E7%9A%84%E9%AB%98%E9%98%B6%E5%87%BD%E6%95%B0/"/>
+    <id>https://redbiga.github.io/2024/09/24/Java%E9%9B%86%E5%90%88%E6%A1%86%E6%9E%B6%E4%B8%AD%E7%9A%84%E9%AB%98%E9%98%B6%E5%87%BD%E6%95%B0/</id>
     <published>2024-09-24T15:06:27.535Z</published>
     <updated>2024-09-24T15:52:48.510Z</updated>
     
@@ -504,19 +504,19 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="函数式编程" scheme="http://www.bojiboqi.fun/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
+    <category term="函数式编程" scheme="https://redbiga.github.io/tags/%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B/"/>
     
-    <category term="集合" scheme="http://www.bojiboqi.fun/tags/%E9%9B%86%E5%90%88/"/>
+    <category term="集合" scheme="https://redbiga.github.io/tags/%E9%9B%86%E5%90%88/"/>
     
   </entry>
   
   <entry>
     <title>方法引用method reference</title>
-    <link href="http://www.bojiboqi.fun/2024/09/24/%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8method%20reference/"/>
-    <id>http://www.bojiboqi.fun/2024/09/24/%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8method%20reference/</id>
+    <link href="https://redbiga.github.io/2024/09/24/%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8method%20reference/"/>
+    <id>https://redbiga.github.io/2024/09/24/%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8method%20reference/</id>
     <published>2024-09-24T15:04:46.878Z</published>
     <updated>2024-09-24T15:39:12.432Z</updated>
     
@@ -532,10 +532,10 @@
     
     
     
-    <category term="java" scheme="http://www.bojiboqi.fun/categories/java/"/>
+    <category term="java" scheme="https://redbiga.github.io/categories/java/"/>
     
     
-    <category term="jvm" scheme="http://www.bojiboqi.fun/tags/jvm/"/>
+    <category term="jvm" scheme="https://redbiga.github.io/tags/jvm/"/>
     
   </entry>
   

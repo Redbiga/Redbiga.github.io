@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    background:
+      radial-gradient(520px 420px at 82% 22%, rgba(139, 92, 246, 0.42), transparent 70%),
+      radial-gradient(480px 360px at 4% 96%, rgba(34, 211, 238, 0.18), transparent 72%),
+      linear-gradient(150deg, #0A0F1E 0%, #101A33 55%, #0B1224 100%);
+    color: #F8FAFC;
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", sans-serif;
+  }
+  .stars { position: absolute; inset: 0; }
+  .stars i { position: absolute; border-radius: 50%; background: #E2E8F0; }
+  .moon { position: absolute; right: 104px; top: 84px; width: 150px; height: 150px; filter: drop-shadow(0 0 40px rgba(251, 191, 36, 0.35)); }
+  .antlers { position: absolute; right: 24px; top: 70px; width: 190px; opacity: 0.9; }
+  .mountains { position: absolute; left: 0; right: 0; bottom: 0; width: 1200px; height: 230px; }
+  .content { position: absolute; left: 84px; top: 120px; }
+  .eyebrow {
+    font-family: ui-monospace, "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+    font-size: 16px; letter-spacing: 0.34em; color: #22D3EE; display: flex; align-items: center; gap: 14px;
+  }
+  .eyebrow::before { content: ""; width: 34px; height: 1px; background: #22D3EE; opacity: 0.6; }
+  h1 {
+    margin: 26px 0 0; font-size: 118px; font-weight: 800; letter-spacing: 0.05em; line-height: 1.02;
+    background: linear-gradient(180deg, #FFFFFF 25%, #C7D2FE 120%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .latin {
+    margin-top: 20px; font-family: ui-monospace, "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+    font-size: 26px; color: #CBD5E1; letter-spacing: 0.03em;
+  }
+  .latin span { color: #64748B; margin: 0 8px; }
+  .latin em { font-style: normal; color: #22D3EE; }
+  .tagline { margin-top: 16px; font-size: 24px; color: #94A3B8; letter-spacing: 0.04em; }
+  .url {
+    position: absolute; left: 84px; bottom: 52px; display: inline-flex; align-items: center; gap: 12px;
+    padding: 11px 22px; border-radius: 999px; border: 1px solid rgba(148, 163, 184, 0.35);
+    background: rgba(17, 26, 51, 0.65); font-family: ui-monospace, Consolas, monospace;
+    font-size: 18px; color: #E2E8F0; letter-spacing: 0.02em;
+  }
+  .url b { width: 9px; height: 9px; border-radius: 50%; background: #22D3EE; box-shadow: 0 0 12px #22D3EE; }
+</style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+
+  <svg class="moon" viewBox="0 0 200 200">
+    <defs>
+      <linearGradient id="mf" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F59E0B"/>
+      </linearGradient>
+      <mask id="mm">
+        <rect width="200" height="200" fill="#fff"/>
+        <circle cx="112" cy="74" r="74" fill="#000"/>
+      </mask>
+    </defs>
+    <circle cx="100" cy="100" r="96" fill="none" stroke="#FBBF24" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="2 10"/>
+    <circle cx="100" cy="100" r="80" fill="url(#mf)" mask="url(#mm)"/>
+  </svg>
+
+  <svg class="antlers" viewBox="1030 40 150 160">
+    <g fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1092 168 L1086 142 L1074 116 L1066 88 L1064 60"/>
+      <path d="M1074 116 L1054 102 L1046 84"/>
+      <path d="M1066 88 L1050 74"/>
+      <path d="M1112 168 L1118 142 L1130 116 L1138 88 L1140 60"/>
+      <path d="M1130 116 L1150 102 L1158 84"/>
+      <path d="M1138 88 L1154 74"/>
+    </g>
+    <g fill="#FDE68A">
+      <circle cx="1092" cy="168" r="3"/><circle cx="1086" cy="142" r="3"/><circle cx="1074" cy="116" r="3.4"/>
+      <circle cx="1066" cy="88" r="3"/><circle cx="1064" cy="60" r="3.8"/><circle cx="1054" cy="102" r="2.6"/>
+      <circle cx="1046" cy="84" r="3.4"/><circle cx="1050" cy="74" r="2.6"/><circle cx="1112" cy="168" r="3"/>
+      <circle cx="1118" cy="142" r="3"/><circle cx="1130" cy="116" r="3.4"/><circle cx="1138" cy="88" r="3"/>
+      <circle cx="1140" cy="60" r="3.8"/><circle cx="1150" cy="102" r="2.6"/><circle cx="1158" cy="84" r="3.4"/>
+      <circle cx="1154" cy="74" r="2.6"/>
+    </g>
+  </svg>
+
+  <svg class="mountains" viewBox="0 0 1440 340" preserveAspectRatio="none">
+    <path d="M0 250 L150 226 L300 240 L450 208 L580 234 L700 210 L820 230 L940 176 L1060 214 L1180 160 L1300 204 L1440 182 L1440 340 L0 340 Z" fill="#1A2444"/>
+    <path d="M0 286 L180 266 L340 282 L490 256 L640 278 L800 254 L960 276 L1100 242 L1240 270 L1360 250 L1440 262 L1440 340 L0 340 Z" fill="#131C36"/>
+    <path d="M0 316 L220 302 L420 314 L620 296 L820 312 L1020 294 L1220 310 L1360 292 L1440 300 L1440 340 L0 340 Z" fill="#0A1020"/>
+    <path d="M0 316 L220 302 L420 314 L620 296 L820 312 L1020 294 L1220 310 L1360 292 L1440 300" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.6"/>
+  </svg>
+
+  <div class="content">
+    <div class="eyebrow">HELLO, WORLD</div>
+    <h1>山麋一笑</h1>
+    <div class="latin">ShanMiYiXiao <span>/</span> <em>@Redbiga</em></div>
+    <div class="tagline">在成都读书的学生，爱写代码，也爱动漫。</div>
+  </div>
+
+  <div class="url"><b></b>redbiga.github.io</div>
+
+  <script>
+    (function () {
+      var s = 20241225;
+      function rand() { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }
+      var wrap = document.getElementById('stars');
+      for (var i = 0; i < 120; i++) {
+        var el = document.createElement('i');
+        var size = (rand() * 2.2 + 0.8).toFixed(1);
+        el.style.left = (rand() * 100).toFixed(2) + '%';
+        el.style.top = (rand() * 78).toFixed(2) + '%';
+        el.style.width = size + 'px';
+        el.style.height = size + 'px';
+        el.style.opacity = (rand() * 0.55 + 0.2).toFixed(2);
+        wrap.appendChild(el);
+      }
+    })();
+  </script>
+</body>
+</html>
