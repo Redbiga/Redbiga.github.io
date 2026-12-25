@@ -504,7 +504,7 @@ JUnit 的 @Afterxxx 方法对应的是清理工作，大部分情况下可以自
   const init = () => {
     twikoo.init(Object.assign({
       el: '#twikoo-wrap',
-      envId: 'https://bespoke-salmiakki-69e428.netlify.app',
+      envId: 'https://bespoke-salmiakki-69e428.netlify.app/.netlify/functions/twikoo',
       region: '',
       onCommentLoaded: () => {
         btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
@@ -521,7 +521,7 @@ JUnit 的 @Afterxxx 方法对应的是清理工作，大部分情况下可以自
     const countELement = document.getElementById('twikoo-count')
     if(!countELement) return
     twikoo.getCommentsCount({
-      envId: 'https://bespoke-salmiakki-69e428.netlify.app',
+      envId: 'https://bespoke-salmiakki-69e428.netlify.app/.netlify/functions/twikoo',
       region: '',
       urls: [window.location.pathname],
       includeReply: false

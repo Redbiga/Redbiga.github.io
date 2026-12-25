@@ -315,7 +315,7 @@ Quartz 默认的 JobStore 是 RAMJobstore，也就是把任务和触发器信息
   const init = () => {
     twikoo.init(Object.assign({
       el: '#twikoo-wrap',
-      envId: 'https://bespoke-salmiakki-69e428.netlify.app',
+      envId: 'https://bespoke-salmiakki-69e428.netlify.app/.netlify/functions/twikoo',
       region: '',
       onCommentLoaded: () => {
         btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
@@ -332,7 +332,7 @@ Quartz 默认的 JobStore 是 RAMJobstore，也就是把任务和触发器信息
     const countELement = document.getElementById('twikoo-count')
     if(!countELement) return
     twikoo.getCommentsCount({
-      envId: 'https://bespoke-salmiakki-69e428.netlify.app',
+      envId: 'https://bespoke-salmiakki-69e428.netlify.app/.netlify/functions/twikoo',
       region: '',
       urls: [window.location.pathname],
       includeReply: false

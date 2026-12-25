@@ -202,7 +202,7 @@ POJO持久化之后 -&gt; PO；POJO传输过程中 -&gt; DTO；POJO用作表示�
   const init = () => {
     twikoo.init(Object.assign({
       el: '#twikoo-wrap',
-      envId: 'https://bespoke-salmiakki-69e428.netlify.app',
+      envId: 'https://bespoke-salmiakki-69e428.netlify.app/.netlify/functions/twikoo',
       region: '',
       onCommentLoaded: () => {
         btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
@@ -219,7 +219,7 @@ POJO持久化之后 -&gt; PO；POJO传输过程中 -&gt; DTO；POJO用作表示�
     const countELement = document.getElementById('twikoo-count')
     if(!countELement) return
     twikoo.getCommentsCount({
-      envId: 'https://bespoke-salmiakki-69e428.netlify.app',
+      envId: 'https://bespoke-salmiakki-69e428.netlify.app/.netlify/functions/twikoo',
       region: '',
       urls: [window.location.pathname],
       includeReply: false
